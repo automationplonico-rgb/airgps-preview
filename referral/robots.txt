@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.airgps-pending-domain.com/sitemap.xml
